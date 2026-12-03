@@ -29,13 +29,30 @@ config:
           - 1
           - 1
           - 1
-        multicore:
+        multicore_small:
           num_nodes:
           - 1
           - 1
           - 1
           num_cores:
           - 2
+          - 1
+          - 40
+          num_cores_per_node:
+          - 2
+          - 1
+          - 40
+          parallel_modes:
+          - distributed
+          - shared
+          - hybrid
+        multicore:
+          num_nodes:
+          - 1
+          - 1
+          - 1
+          num_cores:
+          - 41
           - 1
           - 168
           num_cores_per_node:
