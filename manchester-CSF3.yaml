@@ -22,7 +22,7 @@ config:
     slurm:
       defaults:
         directives:
-          --time: 10:00
+          --time: 30:00
       partitions:
         serial:
           num_cores:
