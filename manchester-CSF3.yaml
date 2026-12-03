@@ -23,7 +23,6 @@ config:
       defaults:
         directives:
           --time: 10:00
-          --partition: serial
       partitions:
         serial:
           num_cores:
