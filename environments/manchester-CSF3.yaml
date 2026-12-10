@@ -7,16 +7,16 @@
     module purge
     module load /mnt/eps01-rds/jf01-home01/shared/software/modulefiles/damask/3.0.2
   executables:
-    - label: damask_grid
-      instances:
-        - command: singularity run $DAMASK_grid
-          num_cores: 1
-          parallel_mode: null
-        - command: mpirun singularity run $DAMASK_grid
-          num_cores:
-            start: 2
-            stop: 32
-          parallel_mode: null
+  - label: damask_grid
+    instances:
+    - command: singularity run $DAMASK_grid
+      num_cores: 1
+      parallel_mode: null
+    - command: mpirun singularity run $DAMASK_grid
+      num_cores:
+        start: 2
+        stop: 32
+      parallel_mode: null
 
 - name: matlab_env
   doc: MATLAB R2021a with MTEX 6.1.1 toolbox
@@ -160,6 +160,6 @@
       parallel_mode: null
   - label: python_script
     instances:
-      - command: python "<<script_path>>" <<args>>
-        num_cores: 1
-        parallel_mode: null
+    - command: python "<<script_path>>" <<args>>
+      num_cores: 1
+      parallel_mode: null
